@@ -1,0 +1,35 @@
+import java.util.Scanner;                                         
+                                                                  
+public class App {                                                
+    private static App[] routers = new App[4];                     
+    private static int routerCount = 0;                            
+    private static Scanner scanner = new Scanner(System.in);       
+                                                                  
+    public static void main(String[] args) {                      
+                                                                  
+        routers[routerCount++] = new Router(                      
+                "TP-Link",                                        
+                "Archer C7",                                      
+                700.0f,                                           
+                4000.50,                                          
+                100001);                                          
+        routers[routerCount++] = new Router(                      
+                "ASUS",                                           
+                "RT-AX55",                                        
+                800.0f,                                           
+                6000.50,                                          
+                100002);                                          
+        routers[routerCount++] = new Router(                      
+                "ASUS",                                           
+                "RT-AX55",                                        
+                800.0f,                                           
+                6000.50,                                          
+                100002);                                          
+        routers[routerCount++] = new Router(                      
+                "ASUS",                                           
+                "RT-AX55",                                        
+                800.0f,                                           
+                6000.50,                                          
+                100002);                                          
+                                                                  
+        int choice;                                               
